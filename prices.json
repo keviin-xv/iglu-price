@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-29 15:58:49",
+  "fetched_at": "2026-11-30 04:56:47",
   "cities": [
     {
       "city": "悉尼 Sydney",
@@ -313,8 +313,8 @@
               "type": "studio",
               "price": 825,
               "left": null,
-              "status": "waitlist",
-              "start": "",
+              "status": "available",
+              "start": "27 January 2027",
               "terms": null
             },
             {
@@ -839,7 +839,7 @@
               "price": 585,
               "left": 3,
               "status": "available",
-              "start": "30 November 2026",
+              "start": "",
               "terms": null
             },
             {
