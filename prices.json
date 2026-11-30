@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-11-30 04:56:47",
+  "fetched_at": "2026-11-30 12:51:12",
   "cities": [
     {
       "city": "悉尼 Sydney",
@@ -472,9 +472,9 @@
               "url": "https://iglu.com.au/rooms/sydney/waterloo/standard-studio-apartment-wa/",
               "type": "studio",
               "price": 825,
-              "left": 2,
-              "status": "available",
-              "start": "5 January 2027",
+              "left": null,
+              "status": "waitlist",
+              "start": "",
               "terms": null
             },
             {
