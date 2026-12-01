@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-01 12:49:42",
+  "fetched_at": "2026-12-01 20:19:06",
   "cities": [
     {
       "city": "悉尼 Sydney",
@@ -774,7 +774,7 @@
               "price": 515,
               "left": null,
               "status": "available",
-              "start": "2 December 2026",
+              "start": "",
               "terms": null
             },
             {
