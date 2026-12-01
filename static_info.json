@@ -20,7 +20,7 @@
     "bed": "Double"
   },
   "Broadway|Premium Studio Apartment": {
-    "area": "30m²",
+    "area": "9m²",
     "bed": "Double"
   },
   "Central|Single Bedroom – Share Bathroom": {
@@ -36,7 +36,7 @@
     "bed": "King single"
   },
   "Central|Standard Studio Apartment": {
-    "area": "16.5m²",
+    "area": "9m²",
     "bed": "double"
   },
   "Central Park|Standard Studio Apartment": {
@@ -52,27 +52,27 @@
     "bed": null
   },
   "Central Park|Single Bedroom – 6 Share Apt": {
-    "area": "13m²",
+    "area": "9m²",
     "bed": "King single"
   },
   "Central Park|Single Bedroom – 4 Share Apt": {
-    "area": "13m²",
+    "area": "9m²",
     "bed": "King single"
   },
   "Central Park|Single Bedroom – 3 Share Apt": {
-    "area": "13m²",
+    "area": "9m²",
     "bed": "King single"
   },
   "Chatswood|Single Bedroom – 6 Share Apt": {
-    "area": "13.4m²",
+    "area": "9m²",
     "bed": "King single"
   },
   "Chatswood|Single Bedroom – 5 Share Apt": {
-    "area": "13.4m²",
+    "area": "9m²",
     "bed": "King single"
   },
   "Chatswood|Single Bedroom – 4 Share Apt": {
-    "area": "13.4m²",
+    "area": "9m²",
     "bed": "King single"
   },
   "Chatswood|Standard Studio Apartment": {
@@ -88,7 +88,7 @@
     "bed": "Double"
   },
   "Mascot|Single Bedroom – 6 Share Apt": {
-    "area": "14m²",
+    "area": "9m²",
     "bed": "Double"
   },
   "Mascot|Premium Single Room – 6 Share": {
@@ -120,7 +120,7 @@
     "bed": "King single"
   },
   "Redfern|Standard Studio Apartment": {
-    "area": "19.5m²",
+    "area": "9m²",
     "bed": "Double"
   },
   "Redfern|Premium Studio Apartment": {
@@ -132,7 +132,7 @@
     "bed": "Double"
   },
   "Summer Hill|Premium Studio Apartment": {
-    "area": "18m²",
+    "area": "9m²",
     "bed": "Double"
   },
   "Waterloo|Single Bedroom – 2 Share Apt": {
@@ -148,7 +148,7 @@
     "bed": "Double"
   },
   "Waterloo|Premium Studio Apartment": {
-    "area": "17.3m²",
+    "area": "9m²",
     "bed": "Double"
   },
   "Brisbane City|Single Bedroom – Share Bathroom": {
@@ -156,11 +156,11 @@
     "bed": "King single"
   },
   "Brisbane City|Single Bedroom – 6 Share Apt": {
-    "area": "12.8m²",
+    "area": "9m²",
     "bed": "King single"
   },
   "Brisbane City|Single Bedroom – 5 Share Apt": {
-    "area": "12.8m²",
+    "area": "9m²",
     "bed": "King single"
   },
   "Brisbane City|Standard Studio Apartment": {
@@ -200,7 +200,7 @@
     "bed": "Double"
   },
   "Flagstaff Gardens|Premium Studio Apartment": {
-    "area": "21m²",
+    "area": "9m²",
     "bed": "Double"
   },
   "Flagstaff Gardens|Premium Corner Studio Apartment": {
@@ -212,7 +212,7 @@
     "bed": "King single"
   },
   "Flagstaff Gardens|Premium Single Bedroom – 2 Share": {
-    "area": "56.3m²",
+    "area": "9m²",
     "bed": "Double"
   },
   "Flagstaff Station|Standard Studio Apartment": {
@@ -220,7 +220,7 @@
     "bed": null
   },
   "Flagstaff Station|Premium Studio Apartment": {
-    "area": "18m²",
+    "area": "9m²",
     "bed": null
   },
   "Flagstaff Station|Premium Corner Studio Apartment": {
@@ -252,7 +252,7 @@
     "bed": "Double"
   },
   "Melbourne City|Premium Studio Apartment": {
-    "area": "21m²",
+    "area": "9m²",
     "bed": "Double"
   },
   "South Yarra|Premium Single Bedroom – 6 Share": {
@@ -280,10 +280,10 @@
     "bed": "Double"
   },
   "South Yarra|Premium Studio Apartment": {
-    "area": "25.5m²",
+    "area": "9m²",
     "bed": "Double"
   },
-  "updated_at": "2026-11-15 14:32:58",
+  "updated_at": "2026-12-01 12:53:06",
   "Waterloo|Premium Corner Studio Apartment": {
     "area": "17.3m²",
     "bed": "Double"
@@ -297,11 +297,11 @@
     "bed": "King single"
   },
   "Mascot Duo|Standard Studio Apartment": {
-    "area": "17.7m²",
+    "area": "9m²",
     "bed": "Double"
   },
   "Mascot Duo|Superior Studio Apartment": {
-    "area": "17.7m²",
+    "area": "9m²",
     "bed": "Double"
   },
   "Mascot Duo|Premium Studio Apartment": {
@@ -325,7 +325,7 @@
     "bed": "King single"
   },
   "Central|Single Bedroom – 2 Bedroom Studio": {
-    "area": "11m²",
+    "area": "9m²",
     "bed": "King single"
   }
 }
