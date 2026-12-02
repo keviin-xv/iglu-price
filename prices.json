@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-01 20:19:06",
+  "fetched_at": "2026-12-02 03:50:03",
   "cities": [
     {
       "city": "悉尼 Sydney",
@@ -32,7 +32,7 @@
               "url": "https://iglu.com.au/rooms/sydney/broadway/single-bedroom-4-share-apt-br/",
               "type": "share",
               "price": 690,
-              "left": 3,
+              "left": 1,
               "status": "available",
               "start": "14 December 2026",
               "terms": null
@@ -61,8 +61,8 @@
               "name": "Premium Studio Apartment",
               "url": "https://iglu.com.au/rooms/sydney/broadway/premium-studio-apartment-br/",
               "type": "studio",
-              "price": 850,
-              "left": 1,
+              "price": 1045,
+              "left": 2,
               "status": "available",
               "start": "10 December 2026",
               "terms": null
@@ -282,7 +282,7 @@
               "url": "https://iglu.com.au/rooms/sydney/mascot/single-bedroom-6-share-apt-ma/",
               "type": "share",
               "price": 685,
-              "left": 4,
+              "left": 3,
               "status": "available",
               "start": "",
               "terms": null
@@ -372,7 +372,7 @@
               "url": "https://iglu.com.au/rooms/sydney/redfern/single-bedroom-6-share-apt-re/",
               "type": "share",
               "price": 725,
-              "left": 5,
+              "left": 4,
               "status": "available",
               "start": "3 February 2027",
               "terms": null
