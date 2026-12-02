@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-02 03:50:03",
+  "fetched_at": "2026-12-02 18:59:26",
   "cities": [
     {
       "city": "悉尼 Sydney",
@@ -302,7 +302,7 @@
               "url": "https://iglu.com.au/rooms/sydney/mascot/standard-studio-apartment-ma/",
               "type": "studio",
               "price": 805,
-              "left": null,
+              "left": 4,
               "status": "available",
               "start": "27 January 2027",
               "terms": null
@@ -372,9 +372,9 @@
               "url": "https://iglu.com.au/rooms/sydney/redfern/single-bedroom-6-share-apt-re/",
               "type": "share",
               "price": 725,
-              "left": 4,
+              "left": null,
               "status": "available",
-              "start": "3 February 2027",
+              "start": "15 February 2027",
               "terms": null
             },
             {
@@ -482,7 +482,7 @@
               "url": "https://iglu.com.au/rooms/sydney/waterloo/superior-studio-apartment-wa/",
               "type": "studio",
               "price": 845,
-              "left": null,
+              "left": 4,
               "status": "available",
               "start": "",
               "terms": null
@@ -577,7 +577,7 @@
               "url": "https://iglu.com.au/rooms/brisbane/kelvin-grove/single-bedroom-6-share-apt-kg/",
               "type": "share",
               "price": 399,
-              "left": 2,
+              "left": 1,
               "status": "available",
               "start": "11 February 2027",
               "terms": null
@@ -747,7 +747,7 @@
               "url": "https://iglu.com.au/rooms/melbourne/melbourne-central/standard-studio-apartment-mce/",
               "type": "studio",
               "price": 635,
-              "left": null,
+              "left": 5,
               "status": "available",
               "start": "10 February 2027",
               "terms": null
@@ -772,7 +772,7 @@
               "url": "https://iglu.com.au/rooms/melbourne/melbourne-city/single-bedroom-6-share-apt-mc/",
               "type": "share",
               "price": 515,
-              "left": null,
+              "left": 5,
               "status": "available",
               "start": "",
               "terms": null
