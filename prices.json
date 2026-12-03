@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-02 18:59:26",
+  "fetched_at": "2026-12-03 01:30:02",
   "cities": [
     {
       "city": "悉尼 Sydney",
@@ -161,8 +161,8 @@
               "name": "Premium Corner Studio Apartment",
               "url": "https://iglu.com.au/rooms/sydney/central-park/premium-corner-studio-apartment-cp/",
               "type": "studio",
-              "price": 900,
-              "left": 3,
+              "price": 1075,
+              "left": 4,
               "status": "available",
               "start": "",
               "terms": null
@@ -218,8 +218,8 @@
               "type": "share",
               "price": 585,
               "left": null,
-              "status": "waitlist",
-              "start": "",
+              "status": "available",
+              "start": "8 January 2027",
               "terms": null
             },
             {
@@ -229,7 +229,7 @@
               "price": 605,
               "left": null,
               "status": "available",
-              "start": "",
+              "start": "8 January 2027",
               "terms": null
             },
             {
@@ -237,9 +237,9 @@
               "url": "https://iglu.com.au/rooms/sydney/chatswood/single-bedroom-4-share-apt-ch/",
               "type": "share",
               "price": 625,
-              "left": null,
+              "left": 4,
               "status": "available",
-              "start": "15 December 2026",
+              "start": "",
               "terms": null
             },
             {
@@ -412,7 +412,7 @@
               "url": "https://iglu.com.au/rooms/sydney/redfern/standard-studio-apartment-re/",
               "type": "studio",
               "price": 895,
-              "left": null,
+              "left": 3,
               "status": "available",
               "start": "15 February 2027",
               "terms": null
@@ -482,7 +482,7 @@
               "url": "https://iglu.com.au/rooms/sydney/waterloo/superior-studio-apartment-wa/",
               "type": "studio",
               "price": 845,
-              "left": 4,
+              "left": 3,
               "status": "available",
               "start": "",
               "terms": null
