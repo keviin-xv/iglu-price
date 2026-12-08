@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08 13:55:46",
+  "fetched_at": "2026-12-08 19:14:26",
   "cities": [
     {
       "city": "悉尼 Sydney",
@@ -722,7 +722,7 @@
               "url": "https://iglu.com.au/rooms/melbourne/flagstaff-station/premium-studio-apartment-cnr-fs/",
               "type": "studio",
               "price": 765,
-              "left": 2,
+              "left": 3,
               "status": "available",
               "start": "",
               "terms": null
