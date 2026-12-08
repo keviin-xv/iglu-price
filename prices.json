@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07 20:24:26",
+  "fetched_at": "2026-12-08 08:57:45",
   "cities": [
     {
       "city": "悉尼 Sydney",
@@ -61,8 +61,8 @@
               "name": "Premium Studio Apartment",
               "url": "https://iglu.com.au/rooms/sydney/broadway/premium-studio-apartment-br/",
               "type": "studio",
-              "price": 1045,
-              "left": 2,
+              "price": 850,
+              "left": 1,
               "status": "available",
               "start": "10 December 2026",
               "terms": null
@@ -162,7 +162,7 @@
               "url": "https://iglu.com.au/rooms/sydney/central-park/premium-corner-studio-apartment-cp/",
               "type": "studio",
               "price": 1085,
-              "left": null,
+              "left": 5,
               "status": "available",
               "start": "",
               "terms": null
@@ -217,9 +217,9 @@
               "url": "https://iglu.com.au/rooms/sydney/chatswood/single-bedroom-6-share-apt-ch/",
               "type": "share",
               "price": 595,
-              "left": 3,
-              "status": "available",
-              "start": "3 February 2027",
+              "left": null,
+              "status": "waitlist",
+              "start": "",
               "terms": null
             },
             {
@@ -236,10 +236,10 @@
               "name": "Single Bedroom – 4 Share Apt",
               "url": "https://iglu.com.au/rooms/sydney/chatswood/single-bedroom-4-share-apt-ch/",
               "type": "share",
-              "price": 625,
-              "left": 4,
+              "price": 635,
+              "left": 5,
               "status": "available",
-              "start": "",
+              "start": "15 December 2026",
               "terms": null
             },
             {
@@ -772,7 +772,7 @@
               "url": "https://iglu.com.au/rooms/melbourne/melbourne-city/single-bedroom-6-share-apt-mc/",
               "type": "share",
               "price": 515,
-              "left": 5,
+              "left": 4,
               "status": "available",
               "start": "",
               "terms": null
