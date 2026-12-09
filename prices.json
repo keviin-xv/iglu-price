@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-08 19:14:26",
+  "fetched_at": "2026-12-09 08:23:56",
   "cities": [
     {
       "city": "悉尼 Sydney",
@@ -87,7 +87,7 @@
               "url": "https://iglu.com.au/rooms/sydney/central/single-bedroom-6-share-apt-ce/",
               "type": "share",
               "price": 775,
-              "left": 5,
+              "left": 4,
               "status": "available",
               "start": "1 January 2027",
               "terms": null
@@ -227,7 +227,7 @@
               "url": "https://iglu.com.au/rooms/sydney/chatswood/single-bedroom-5-share-apt-ch/",
               "type": "share",
               "price": 605,
-              "left": 4,
+              "left": 2,
               "status": "available",
               "start": "3 February 2027",
               "terms": null
@@ -237,7 +237,7 @@
               "url": "https://iglu.com.au/rooms/sydney/chatswood/single-bedroom-4-share-apt-ch/",
               "type": "share",
               "price": 635,
-              "left": 5,
+              "left": 4,
               "status": "available",
               "start": "15 December 2026",
               "terms": null
@@ -436,10 +436,10 @@
               "name": "Standard Studio Apartment",
               "url": "https://iglu.com.au/rooms/sydney/summer-hill/standard-studio-apartment-sh/",
               "type": "studio",
-              "price": 805,
+              "price": 745,
               "left": null,
               "status": "available",
-              "start": "9 December 2026",
+              "start": "",
               "terms": null
             },
             {
@@ -449,7 +449,7 @@
               "price": 765,
               "left": null,
               "status": "available",
-              "start": "9 December 2026",
+              "start": "",
               "terms": null
             }
           ]
@@ -667,8 +667,8 @@
               "url": "https://iglu.com.au/rooms/melbourne/flagstaff-gardens/premium-corner-studio-apartment-fg/",
               "type": "studio",
               "price": 735,
-              "left": 1,
-              "status": "available",
+              "left": null,
+              "status": "waitlist",
               "start": "",
               "terms": null
             },
@@ -722,7 +722,7 @@
               "url": "https://iglu.com.au/rooms/melbourne/flagstaff-station/premium-studio-apartment-cnr-fs/",
               "type": "studio",
               "price": 765,
-              "left": 3,
+              "left": 2,
               "status": "available",
               "start": "",
               "terms": null
