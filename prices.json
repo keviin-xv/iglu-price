@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-09 15:53:32",
+  "fetched_at": "2026-12-09 21:57:03",
   "cities": [
     {
       "city": "悉尼 Sydney",
@@ -87,9 +87,9 @@
               "url": "https://iglu.com.au/rooms/sydney/central/single-bedroom-6-share-apt-ce/",
               "type": "share",
               "price": 775,
-              "left": 4,
+              "left": null,
               "status": "available",
-              "start": "1 January 2027",
+              "start": "",
               "terms": null
             },
             {
@@ -202,7 +202,7 @@
               "url": "https://iglu.com.au/rooms/sydney/central-park/single-bedroom-3-share-apt-cp/",
               "type": "share",
               "price": 730,
-              "left": 3,
+              "left": 2,
               "status": "available",
               "start": "",
               "terms": null
@@ -772,9 +772,9 @@
               "url": "https://iglu.com.au/rooms/melbourne/melbourne-city/single-bedroom-6-share-apt-mc/",
               "type": "share",
               "price": 515,
-              "left": 1,
+              "left": 3,
               "status": "available",
-              "start": "3 February 2027",
+              "start": "",
               "terms": null
             },
             {
