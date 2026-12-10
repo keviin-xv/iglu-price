@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-09 21:57:03",
+  "fetched_at": "2026-12-10 11:57:30",
   "cities": [
     {
       "city": "悉尼 Sydney",
@@ -64,7 +64,7 @@
               "price": 850,
               "left": 1,
               "status": "available",
-              "start": "10 December 2026",
+              "start": "",
               "terms": null
             }
           ]
@@ -202,7 +202,7 @@
               "url": "https://iglu.com.au/rooms/sydney/central-park/single-bedroom-3-share-apt-cp/",
               "type": "share",
               "price": 730,
-              "left": 2,
+              "left": 3,
               "status": "available",
               "start": "",
               "terms": null
@@ -282,9 +282,9 @@
               "url": "https://iglu.com.au/rooms/sydney/mascot/single-bedroom-6-share-apt-ma/",
               "type": "share",
               "price": 685,
-              "left": 1,
+              "left": null,
               "status": "available",
-              "start": "",
+              "start": "27 January 2027",
               "terms": null
             },
             {
@@ -303,8 +303,8 @@
               "type": "studio",
               "price": 805,
               "left": null,
-              "status": "waitlist",
-              "start": "",
+              "status": "available",
+              "start": "26 January 2027",
               "terms": null
             },
             {
@@ -312,9 +312,9 @@
               "url": "https://iglu.com.au/rooms/sydney/mascot/premium-studio-apartment-ma/",
               "type": "studio",
               "price": 825,
-              "left": 3,
+              "left": null,
               "status": "available",
-              "start": "27 January 2027",
+              "start": "",
               "terms": null
             },
             {
@@ -412,7 +412,7 @@
               "url": "https://iglu.com.au/rooms/sydney/redfern/standard-studio-apartment-re/",
               "type": "studio",
               "price": 895,
-              "left": 5,
+              "left": 4,
               "status": "available",
               "start": "15 February 2027",
               "terms": null
@@ -438,7 +438,7 @@
               "type": "studio",
               "price": 745,
               "left": null,
-              "status": "available",
+              "status": "waitlist",
               "start": "",
               "terms": null
             },
@@ -473,8 +473,8 @@
               "type": "studio",
               "price": 825,
               "left": null,
-              "status": "waitlist",
-              "start": "",
+              "status": "available",
+              "start": "5 January 2027",
               "terms": null
             },
             {
@@ -483,7 +483,7 @@
               "type": "studio",
               "price": 845,
               "left": null,
-              "status": "waitlist",
+              "status": "available",
               "start": "",
               "terms": null
             },
@@ -504,7 +504,7 @@
               "price": 905,
               "left": null,
               "status": "available",
-              "start": "",
+              "start": "5 January 2027",
               "terms": null
             }
           ]
@@ -721,10 +721,10 @@
               "name": "Premium Corner Studio Apartment",
               "url": "https://iglu.com.au/rooms/melbourne/flagstaff-station/premium-studio-apartment-cnr-fs/",
               "type": "studio",
-              "price": 765,
-              "left": 2,
+              "price": 825,
+              "left": 1,
               "status": "available",
-              "start": "",
+              "start": "2 February 2027",
               "terms": null
             },
             {
@@ -772,7 +772,7 @@
               "url": "https://iglu.com.au/rooms/melbourne/melbourne-city/single-bedroom-6-share-apt-mc/",
               "type": "share",
               "price": 515,
-              "left": 3,
+              "left": 2,
               "status": "available",
               "start": "",
               "terms": null
@@ -802,7 +802,7 @@
               "url": "https://iglu.com.au/rooms/melbourne/melbourne-city/premium-studio-apartment-mc/",
               "type": "studio",
               "price": 715,
-              "left": null,
+              "left": 4,
               "status": "available",
               "start": "10 February 2027",
               "terms": null
@@ -836,8 +836,8 @@
               "name": "Premium Single Bedroom – 5 Share",
               "url": "https://iglu.com.au/rooms/melbourne/south-yarra/premium-single-bedroom-5-share-apt-sy/",
               "type": "share",
-              "price": 585,
-              "left": 2,
+              "price": 645,
+              "left": 1,
               "status": "available",
               "start": "",
               "terms": null
