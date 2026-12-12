@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12 00:06:45",
+  "fetched_at": "2026-12-12 12:50:53",
   "cities": [
     {
       "city": "悉尼 Sydney",
@@ -162,7 +162,7 @@
               "url": "https://iglu.com.au/rooms/sydney/central-park/premium-corner-studio-apartment-cp/",
               "type": "studio",
               "price": 1085,
-              "left": 4,
+              "left": 3,
               "status": "available",
               "start": "",
               "terms": null
@@ -237,7 +237,7 @@
               "url": "https://iglu.com.au/rooms/sydney/chatswood/single-bedroom-4-share-apt-ch/",
               "type": "share",
               "price": 635,
-              "left": 3,
+              "left": 2,
               "status": "available",
               "start": "15 December 2026",
               "terms": null
@@ -412,7 +412,7 @@
               "url": "https://iglu.com.au/rooms/sydney/redfern/standard-studio-apartment-re/",
               "type": "studio",
               "price": 895,
-              "left": 3,
+              "left": 2,
               "status": "available",
               "start": "15 February 2027",
               "terms": null
@@ -472,7 +472,7 @@
               "url": "https://iglu.com.au/rooms/sydney/waterloo/standard-studio-apartment-wa/",
               "type": "studio",
               "price": 825,
-              "left": null,
+              "left": 5,
               "status": "available",
               "start": "5 January 2027",
               "terms": null
@@ -721,10 +721,10 @@
               "name": "Premium Corner Studio Apartment",
               "url": "https://iglu.com.au/rooms/melbourne/flagstaff-station/premium-studio-apartment-cnr-fs/",
               "type": "studio",
-              "price": 825,
-              "left": 1,
-              "status": "available",
-              "start": "2 February 2027",
+              "price": 765,
+              "left": null,
+              "status": "waitlist",
+              "start": "",
               "terms": null
             },
             {
