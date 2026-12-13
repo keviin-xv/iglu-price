@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-12 22:53:26",
+  "fetched_at": "2026-12-13 10:40:18",
   "cities": [
     {
       "city": "悉尼 Sydney",
@@ -542,9 +542,9 @@
               "url": "https://iglu.com.au/rooms/brisbane/brisbane-city/single-bedroom-5-share-apt-bc/",
               "type": "share",
               "price": 529,
-              "left": 1,
-              "status": "available",
-              "start": "16 February 2027",
+              "left": null,
+              "status": "waitlist",
+              "start": "",
               "terms": null
             },
             {
@@ -552,9 +552,9 @@
               "url": "https://iglu.com.au/rooms/brisbane/brisbane-city/standard-studio-apartment-bc/",
               "type": "studio",
               "price": 719,
-              "left": 1,
-              "status": "available",
-              "start": "6 January 2027",
+              "left": null,
+              "status": "waitlist",
+              "start": "",
               "terms": null
             },
             {
@@ -747,7 +747,7 @@
               "url": "https://iglu.com.au/rooms/melbourne/melbourne-central/standard-studio-apartment-mce/",
               "type": "studio",
               "price": 635,
-              "left": null,
+              "left": 5,
               "status": "available",
               "start": "10 February 2027",
               "terms": null
