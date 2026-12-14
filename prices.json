@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-13 22:29:03",
+  "fetched_at": "2026-12-14 11:30:47",
   "cities": [
     {
       "city": "悉尼 Sydney",
@@ -14,7 +14,7 @@
               "price": 805,
               "left": null,
               "status": "available",
-              "start": "14 December 2026",
+              "start": "",
               "terms": null
             },
             {
@@ -24,7 +24,7 @@
               "price": 805,
               "left": null,
               "status": "available",
-              "start": "14 December 2026",
+              "start": "",
               "terms": null
             },
             {
@@ -34,7 +34,7 @@
               "price": 690,
               "left": 1,
               "status": "available",
-              "start": "14 December 2026",
+              "start": "",
               "terms": null
             },
             {
@@ -44,7 +44,7 @@
               "price": 895,
               "left": null,
               "status": "available",
-              "start": "14 December 2026",
+              "start": "",
               "terms": null
             },
             {
@@ -97,9 +97,9 @@
               "url": "https://iglu.com.au/rooms/sydney/central/single-bedroom-5-share-apt-ce/",
               "type": "share",
               "price": 795,
-              "left": 1,
-              "status": "available",
-              "start": "1 January 2027",
+              "left": null,
+              "status": "waitlist",
+              "start": "",
               "terms": null
             },
             {
@@ -372,7 +372,7 @@
               "url": "https://iglu.com.au/rooms/sydney/redfern/single-bedroom-6-share-apt-re/",
               "type": "share",
               "price": 725,
-              "left": null,
+              "left": 4,
               "status": "available",
               "start": "15 February 2027",
               "terms": null
@@ -412,7 +412,7 @@
               "url": "https://iglu.com.au/rooms/sydney/redfern/standard-studio-apartment-re/",
               "type": "studio",
               "price": 895,
-              "left": 2,
+              "left": 1,
               "status": "available",
               "start": "15 February 2027",
               "terms": null
@@ -472,7 +472,7 @@
               "url": "https://iglu.com.au/rooms/sydney/waterloo/standard-studio-apartment-wa/",
               "type": "studio",
               "price": 825,
-              "left": 5,
+              "left": 3,
               "status": "available",
               "start": "5 January 2027",
               "terms": null
@@ -746,8 +746,8 @@
               "name": "Standard Studio Apartment",
               "url": "https://iglu.com.au/rooms/melbourne/melbourne-central/standard-studio-apartment-mce/",
               "type": "studio",
-              "price": 635,
-              "left": 4,
+              "price": 645,
+              "left": null,
               "status": "available",
               "start": "10 February 2027",
               "terms": null
