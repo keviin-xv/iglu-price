@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14 11:30:47",
+  "fetched_at": "2026-12-14 18:23:07",
   "cities": [
     {
       "city": "悉尼 Sydney",
@@ -239,7 +239,7 @@
               "price": 635,
               "left": 1,
               "status": "available",
-              "start": "15 December 2026",
+              "start": "",
               "terms": null
             },
             {
@@ -247,9 +247,9 @@
               "url": "https://iglu.com.au/rooms/sydney/chatswood/standard-studio-apartment-ch/",
               "type": "studio",
               "price": 775,
-              "left": 1,
-              "status": "available",
-              "start": "17 February 2027",
+              "left": null,
+              "status": "waitlist",
+              "start": "",
               "terms": null
             },
             {
@@ -372,7 +372,7 @@
               "url": "https://iglu.com.au/rooms/sydney/redfern/single-bedroom-6-share-apt-re/",
               "type": "share",
               "price": 725,
-              "left": 4,
+              "left": 5,
               "status": "available",
               "start": "15 February 2027",
               "terms": null
@@ -422,7 +422,7 @@
               "url": "https://iglu.com.au/rooms/sydney/redfern/premium-studio-apartment-re/",
               "type": "studio",
               "price": 955,
-              "left": null,
+              "left": 5,
               "status": "available",
               "start": "15 February 2027",
               "terms": null
