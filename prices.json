@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-14 18:23:07",
+  "fetched_at": "2026-12-15 03:03:35",
   "cities": [
     {
       "city": "悉尼 Sydney",
@@ -162,7 +162,7 @@
               "url": "https://iglu.com.au/rooms/sydney/central-park/premium-corner-studio-apartment-cp/",
               "type": "studio",
               "price": 1085,
-              "left": 3,
+              "left": 4,
               "status": "available",
               "start": "",
               "terms": null
@@ -472,7 +472,7 @@
               "url": "https://iglu.com.au/rooms/sydney/waterloo/standard-studio-apartment-wa/",
               "type": "studio",
               "price": 825,
-              "left": 3,
+              "left": null,
               "status": "available",
               "start": "5 January 2027",
               "terms": null
@@ -532,9 +532,9 @@
               "url": "https://iglu.com.au/rooms/brisbane/brisbane-city/single-bedroom-6-share-apt-bc/",
               "type": "share",
               "price": 519,
-              "left": 3,
+              "left": 2,
               "status": "available",
-              "start": "18 January 2027",
+              "start": "16 February 2027",
               "terms": null
             },
             {
@@ -817,7 +817,7 @@
               "url": "https://iglu.com.au/rooms/melbourne/south-yarra/premium-single-bedroom-6-share-apt-sy/",
               "type": "share",
               "price": 575,
-              "left": 4,
+              "left": 3,
               "status": "available",
               "start": "28 December 2026",
               "terms": null
@@ -827,7 +827,7 @@
               "url": "https://iglu.com.au/rooms/melbourne/south-yarra/single-bedroom-6-share-apt-sy/",
               "type": "share",
               "price": 555,
-              "left": null,
+              "left": 5,
               "status": "available",
               "start": "",
               "terms": null
