@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-16 02:48:09",
+  "fetched_at": "2026-12-16 10:33:12",
   "cities": [
     {
       "city": "悉尼 Sydney",
@@ -61,8 +61,8 @@
               "name": "Premium Studio Apartment",
               "url": "https://iglu.com.au/rooms/sydney/broadway/premium-studio-apartment-br/",
               "type": "studio",
-              "price": 1055,
-              "left": 2,
+              "price": 850,
+              "left": 1,
               "status": "available",
               "start": "",
               "terms": null
@@ -152,9 +152,9 @@
               "url": "https://iglu.com.au/rooms/sydney/central-park/premium-studio-apartment-2/",
               "type": "studio",
               "price": 1045,
-              "left": 1,
-              "status": "available",
-              "start": "12 February 2027",
+              "left": null,
+              "status": "waitlist",
+              "start": "",
               "terms": null
             },
             {
@@ -162,7 +162,7 @@
               "url": "https://iglu.com.au/rooms/sydney/central-park/premium-corner-studio-apartment-cp/",
               "type": "studio",
               "price": 1085,
-              "left": 4,
+              "left": 2,
               "status": "available",
               "start": "",
               "terms": null
@@ -191,7 +191,7 @@
               "name": "Single Bedroom – 4 Share Apt",
               "url": "https://iglu.com.au/rooms/sydney/central-park/single-bedroom-4-share-apt-cp/",
               "type": "share",
-              "price": 865,
+              "price": 710,
               "left": null,
               "status": "available",
               "start": "",
@@ -282,7 +282,7 @@
               "url": "https://iglu.com.au/rooms/sydney/mascot/single-bedroom-6-share-apt-ma/",
               "type": "share",
               "price": 685,
-              "left": null,
+              "left": 4,
               "status": "available",
               "start": "27 January 2027",
               "terms": null
@@ -302,7 +302,7 @@
               "url": "https://iglu.com.au/rooms/sydney/mascot/standard-studio-apartment-ma/",
               "type": "studio",
               "price": 805,
-              "left": 4,
+              "left": 3,
               "status": "available",
               "start": "26 January 2027",
               "terms": null
@@ -372,7 +372,7 @@
               "url": "https://iglu.com.au/rooms/sydney/redfern/single-bedroom-6-share-apt-re/",
               "type": "share",
               "price": 725,
-              "left": 5,
+              "left": 3,
               "status": "available",
               "start": "15 February 2027",
               "terms": null
@@ -647,7 +647,7 @@
               "url": "https://iglu.com.au/rooms/melbourne/flagstaff-gardens/standard-studio-apartment-fg/",
               "type": "studio",
               "price": 635,
-              "left": 4,
+              "left": 3,
               "status": "available",
               "start": "",
               "terms": null
@@ -772,7 +772,7 @@
               "url": "https://iglu.com.au/rooms/melbourne/melbourne-city/single-bedroom-6-share-apt-mc/",
               "type": "share",
               "price": 515,
-              "left": 5,
+              "left": 4,
               "status": "available",
               "start": "17 February 2027",
               "terms": null
