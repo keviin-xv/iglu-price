@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-17 13:57:12",
+  "fetched_at": "2026-12-18 03:04:57",
   "cities": [
     {
       "city": "悉尼 Sydney",
@@ -218,7 +218,7 @@
               "type": "share",
               "price": 595,
               "left": null,
-              "status": "waitlist",
+              "status": "unavailable",
               "start": "",
               "terms": null
             },
@@ -226,10 +226,10 @@
               "name": "Single Bedroom – 5 Share Apt",
               "url": "https://iglu.com.au/rooms/sydney/chatswood/single-bedroom-5-share-apt-ch/",
               "type": "share",
-              "price": 605,
+              "price": 615,
               "left": null,
-              "status": "waitlist",
-              "start": "",
+              "status": "available",
+              "start": "22 February 2027",
               "terms": null
             },
             {
@@ -238,7 +238,7 @@
               "type": "share",
               "price": 635,
               "left": null,
-              "status": "waitlist",
+              "status": "unavailable",
               "start": "",
               "terms": null
             },
@@ -248,7 +248,7 @@
               "type": "studio",
               "price": 775,
               "left": null,
-              "status": "waitlist",
+              "status": "unavailable",
               "start": "",
               "terms": null
             },
@@ -257,7 +257,7 @@
               "url": "https://iglu.com.au/rooms/sydney/chatswood/superior-studio-apartment-ch/",
               "type": "studio",
               "price": 785,
-              "left": 5,
+              "left": null,
               "status": "available",
               "start": "",
               "terms": null
@@ -817,7 +817,7 @@
               "url": "https://iglu.com.au/rooms/melbourne/south-yarra/premium-single-bedroom-6-share-apt-sy/",
               "type": "share",
               "price": 575,
-              "left": 4,
+              "left": null,
               "status": "available",
               "start": "28 December 2026",
               "terms": null
@@ -827,7 +827,7 @@
               "url": "https://iglu.com.au/rooms/melbourne/south-yarra/single-bedroom-6-share-apt-sy/",
               "type": "share",
               "price": 555,
-              "left": 3,
+              "left": null,
               "status": "available",
               "start": "",
               "terms": null
@@ -836,8 +836,8 @@
               "name": "Premium Single Bedroom – 5 Share",
               "url": "https://iglu.com.au/rooms/melbourne/south-yarra/premium-single-bedroom-5-share-apt-sy/",
               "type": "share",
-              "price": 645,
-              "left": 1,
+              "price": 585,
+              "left": null,
               "status": "available",
               "start": "",
               "terms": null
