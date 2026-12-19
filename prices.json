@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-19 03:00:27",
+  "fetched_at": "2026-12-19 08:54:09",
   "cities": [
     {
       "city": "悉尼 Sydney",
@@ -282,7 +282,7 @@
               "url": "https://iglu.com.au/rooms/sydney/mascot/single-bedroom-6-share-apt-ma/",
               "type": "share",
               "price": 685,
-              "left": 5,
+              "left": 4,
               "status": "available",
               "start": "27 January 2027",
               "terms": null
@@ -772,7 +772,7 @@
               "url": "https://iglu.com.au/rooms/melbourne/melbourne-city/single-bedroom-6-share-apt-mc/",
               "type": "share",
               "price": 515,
-              "left": 5,
+              "left": 4,
               "status": "available",
               "start": "17 February 2027",
               "terms": null
