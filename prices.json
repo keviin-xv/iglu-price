@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-20 02:44:59",
+  "fetched_at": "2026-12-20 08:59:53",
   "cities": [
     {
       "city": "悉尼 Sydney",
@@ -577,7 +577,7 @@
               "url": "https://iglu.com.au/rooms/brisbane/kelvin-grove/single-bedroom-6-share-apt-kg/",
               "type": "share",
               "price": 399,
-              "left": 3,
+              "left": 2,
               "status": "available",
               "start": "11 February 2027",
               "terms": null
