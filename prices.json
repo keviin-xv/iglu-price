@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22 09:48:20",
+  "fetched_at": "2026-12-22 14:45:00",
   "cities": [
     {
       "city": "悉尼 Sydney",
@@ -637,9 +637,9 @@
               "url": "https://iglu.com.au/rooms/melbourne/flagstaff-gardens/single-studio-apartment/",
               "type": "studio",
               "price": 635,
-              "left": null,
-              "status": "waitlist",
-              "start": "",
+              "left": 1,
+              "status": "available",
+              "start": "15 February 2027",
               "terms": null
             },
             {
@@ -772,9 +772,9 @@
               "url": "https://iglu.com.au/rooms/melbourne/melbourne-city/single-bedroom-6-share-apt-mc/",
               "type": "share",
               "price": 515,
-              "left": null,
-              "status": "waitlist",
-              "start": "",
+              "left": 1,
+              "status": "available",
+              "start": "17 February 2027",
               "terms": null
             },
             {
