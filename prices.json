@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-21 16:28:43",
+  "fetched_at": "2026-12-22 04:44:20",
   "cities": [
     {
       "city": "悉尼 Sydney",
@@ -282,7 +282,7 @@
               "url": "https://iglu.com.au/rooms/sydney/mascot/single-bedroom-6-share-apt-ma/",
               "type": "share",
               "price": 685,
-              "left": 3,
+              "left": null,
               "status": "available",
               "start": "27 January 2027",
               "terms": null
@@ -302,7 +302,7 @@
               "url": "https://iglu.com.au/rooms/sydney/mascot/standard-studio-apartment-ma/",
               "type": "studio",
               "price": 805,
-              "left": 1,
+              "left": null,
               "status": "available",
               "start": "26 January 2027",
               "terms": null
@@ -337,7 +337,7 @@
               "url": "https://iglu.com.au/rooms/sydney/mascot-duo/standard-studio-apartment-md/",
               "type": "studio",
               "price": 815,
-              "left": 5,
+              "left": null,
               "status": "available",
               "start": "5 January 2027",
               "terms": null
@@ -577,7 +577,7 @@
               "url": "https://iglu.com.au/rooms/brisbane/kelvin-grove/single-bedroom-6-share-apt-kg/",
               "type": "share",
               "price": 399,
-              "left": 3,
+              "left": 2,
               "status": "available",
               "start": "11 February 2027",
               "terms": null
@@ -772,7 +772,7 @@
               "url": "https://iglu.com.au/rooms/melbourne/melbourne-city/single-bedroom-6-share-apt-mc/",
               "type": "share",
               "price": 515,
-              "left": 4,
+              "left": 2,
               "status": "available",
               "start": "17 February 2027",
               "terms": null
