@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-23 03:55:56",
+  "fetched_at": "2026-12-23 09:29:49",
   "cities": [
     {
       "city": "悉尼 Sydney",
@@ -162,7 +162,7 @@
               "url": "https://iglu.com.au/rooms/sydney/central-park/premium-corner-studio-apartment-cp/",
               "type": "studio",
               "price": 1085,
-              "left": 2,
+              "left": 1,
               "status": "available",
               "start": "",
               "terms": null
@@ -337,7 +337,7 @@
               "url": "https://iglu.com.au/rooms/sydney/mascot-duo/standard-studio-apartment-md/",
               "type": "studio",
               "price": 815,
-              "left": null,
+              "left": 4,
               "status": "available",
               "start": "5 January 2027",
               "terms": null
@@ -422,7 +422,7 @@
               "url": "https://iglu.com.au/rooms/sydney/redfern/premium-studio-apartment-re/",
               "type": "studio",
               "price": 955,
-              "left": 5,
+              "left": 4,
               "status": "available",
               "start": "15 February 2027",
               "terms": null
@@ -679,7 +679,7 @@
               "price": 515,
               "left": 5,
               "status": "available",
-              "start": "11 February 2027",
+              "start": "4 February 2027",
               "terms": null
             },
             {
@@ -772,9 +772,9 @@
               "url": "https://iglu.com.au/rooms/melbourne/melbourne-city/single-bedroom-6-share-apt-mc/",
               "type": "share",
               "price": 515,
-              "left": 1,
-              "status": "available",
-              "start": "17 February 2027",
+              "left": null,
+              "status": "waitlist",
+              "start": "",
               "terms": null
             },
             {
@@ -792,7 +792,7 @@
               "url": "https://iglu.com.au/rooms/melbourne/melbourne-city/standard-studio-apartment-mc/",
               "type": "studio",
               "price": 665,
-              "left": 4,
+              "left": 5,
               "status": "available",
               "start": "10 February 2027",
               "terms": null
