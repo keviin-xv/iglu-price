@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-22 14:45:00",
+  "fetched_at": "2026-12-23 03:55:56",
   "cities": [
     {
       "city": "悉尼 Sydney",
@@ -108,7 +108,7 @@
               "type": "studio",
               "price": 885,
               "left": null,
-              "status": "waitlist",
+              "status": "unavailable",
               "start": "",
               "terms": null
             },
@@ -227,7 +227,7 @@
               "url": "https://iglu.com.au/rooms/sydney/chatswood/single-bedroom-5-share-apt-ch/",
               "type": "share",
               "price": 615,
-              "left": 4,
+              "left": 3,
               "status": "available",
               "start": "25 February 2027",
               "terms": null
@@ -532,7 +532,7 @@
               "url": "https://iglu.com.au/rooms/brisbane/brisbane-city/single-bedroom-6-share-apt-bc/",
               "type": "share",
               "price": 519,
-              "left": 3,
+              "left": 2,
               "status": "available",
               "start": "1 February 2027",
               "terms": null
@@ -542,7 +542,7 @@
               "url": "https://iglu.com.au/rooms/brisbane/brisbane-city/single-bedroom-5-share-apt-bc/",
               "type": "share",
               "price": 529,
-              "left": 2,
+              "left": 1,
               "status": "available",
               "start": "19 February 2027",
               "terms": null
@@ -609,7 +609,7 @@
               "price": 479,
               "left": 1,
               "status": "available",
-              "start": "11 February 2027",
+              "start": "10 February 2027",
               "terms": null
             },
             {
@@ -677,9 +677,9 @@
               "url": "https://iglu.com.au/rooms/melbourne/flagstaff-gardens/single-bedroom-2-share-apt-fg/",
               "type": "share",
               "price": 515,
-              "left": null,
+              "left": 5,
               "status": "available",
-              "start": "4 February 2027",
+              "start": "11 February 2027",
               "terms": null
             },
             {
@@ -792,7 +792,7 @@
               "url": "https://iglu.com.au/rooms/melbourne/melbourne-city/standard-studio-apartment-mc/",
               "type": "studio",
               "price": 665,
-              "left": 5,
+              "left": 4,
               "status": "available",
               "start": "10 February 2027",
               "terms": null
