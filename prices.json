@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-25 14:26:59",
+  "fetched_at": "2026-12-26 03:43:23",
   "cities": [
     {
       "city": "悉尼 Sydney",
@@ -337,7 +337,7 @@
               "url": "https://iglu.com.au/rooms/sydney/mascot-duo/standard-studio-apartment-md/",
               "type": "studio",
               "price": 815,
-              "left": 3,
+              "left": 2,
               "status": "available",
               "start": "5 January 2027",
               "terms": null
@@ -422,9 +422,9 @@
               "url": "https://iglu.com.au/rooms/sydney/redfern/premium-studio-apartment-re/",
               "type": "studio",
               "price": 955,
-              "left": 1,
-              "status": "available",
-              "start": "15 February 2027",
+              "left": null,
+              "status": "waitlist",
+              "start": "",
               "terms": null
             }
           ]
@@ -532,7 +532,7 @@
               "url": "https://iglu.com.au/rooms/brisbane/brisbane-city/single-bedroom-6-share-apt-bc/",
               "type": "share",
               "price": 519,
-              "left": 2,
+              "left": 1,
               "status": "available",
               "start": "1 February 2027",
               "terms": null
@@ -577,7 +577,7 @@
               "url": "https://iglu.com.au/rooms/brisbane/kelvin-grove/single-bedroom-6-share-apt-kg/",
               "type": "share",
               "price": 399,
-              "left": null,
+              "left": 5,
               "status": "available",
               "start": "11 February 2027",
               "terms": null
