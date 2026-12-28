@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-27 14:08:22",
+  "fetched_at": "2026-12-28 03:47:24",
   "cities": [
     {
       "city": "悉尼 Sydney",
@@ -12,7 +12,7 @@
               "url": "https://iglu.com.au/rooms/sydney/broadway/single-bedroom-6-share-apt-br/",
               "type": "share",
               "price": 805,
-              "left": 5,
+              "left": null,
               "status": "available",
               "start": "",
               "terms": null
@@ -162,8 +162,8 @@
               "url": "https://iglu.com.au/rooms/sydney/central-park/premium-corner-studio-apartment-cp/",
               "type": "studio",
               "price": 1085,
-              "left": 1,
-              "status": "available",
+              "left": null,
+              "status": "waitlist",
               "start": "",
               "terms": null
             },
@@ -372,7 +372,7 @@
               "url": "https://iglu.com.au/rooms/sydney/redfern/single-bedroom-6-share-apt-re/",
               "type": "share",
               "price": 745,
-              "left": null,
+              "left": 5,
               "status": "available",
               "start": "15 February 2027",
               "terms": null
@@ -481,7 +481,7 @@
               "name": "Superior Studio Apartment",
               "url": "https://iglu.com.au/rooms/sydney/waterloo/superior-studio-apartment-wa/",
               "type": "studio",
-              "price": 845,
+              "price": 740,
               "left": null,
               "status": "available",
               "start": "",
@@ -552,9 +552,9 @@
               "url": "https://iglu.com.au/rooms/brisbane/brisbane-city/standard-studio-apartment-bc/",
               "type": "studio",
               "price": 719,
-              "left": 5,
+              "left": null,
               "status": "available",
-              "start": "15 January 2027",
+              "start": "",
               "terms": null
             },
             {
@@ -677,7 +677,7 @@
               "url": "https://iglu.com.au/rooms/melbourne/flagstaff-gardens/single-bedroom-2-share-apt-fg/",
               "type": "share",
               "price": 515,
-              "left": 5,
+              "left": 4,
               "status": "available",
               "start": "4 February 2027",
               "terms": null
@@ -819,7 +819,7 @@
               "price": 575,
               "left": null,
               "status": "available",
-              "start": "28 December 2026",
+              "start": "",
               "terms": null
             },
             {
