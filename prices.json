@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-28 03:47:24",
+  "fetched_at": "2026-12-28 10:45:55",
   "cities": [
     {
       "city": "悉尼 Sydney",
@@ -227,9 +227,9 @@
               "url": "https://iglu.com.au/rooms/sydney/chatswood/single-bedroom-5-share-apt-ch/",
               "type": "share",
               "price": 615,
-              "left": 1,
-              "status": "available",
-              "start": "25 February 2027",
+              "left": null,
+              "status": "waitlist",
+              "start": "",
               "terms": null
             },
             {
@@ -282,7 +282,7 @@
               "url": "https://iglu.com.au/rooms/sydney/mascot/single-bedroom-6-share-apt-ma/",
               "type": "share",
               "price": 685,
-              "left": null,
+              "left": 5,
               "status": "available",
               "start": "27 January 2027",
               "terms": null
@@ -372,7 +372,7 @@
               "url": "https://iglu.com.au/rooms/sydney/redfern/single-bedroom-6-share-apt-re/",
               "type": "share",
               "price": 745,
-              "left": 5,
+              "left": 4,
               "status": "available",
               "start": "15 February 2027",
               "terms": null
@@ -577,7 +577,7 @@
               "url": "https://iglu.com.au/rooms/brisbane/kelvin-grove/single-bedroom-6-share-apt-kg/",
               "type": "share",
               "price": 399,
-              "left": 5,
+              "left": 4,
               "status": "available",
               "start": "11 February 2027",
               "terms": null
@@ -774,7 +774,7 @@
               "price": 515,
               "left": null,
               "status": "available",
-              "start": "10 February 2027",
+              "start": "16 February 2027",
               "terms": null
             },
             {
