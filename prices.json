@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-28 17:24:57",
+  "fetched_at": "2026-12-29 05:11:40",
   "cities": [
     {
       "city": "悉尼 Sydney",
@@ -372,9 +372,9 @@
               "url": "https://iglu.com.au/rooms/sydney/redfern/single-bedroom-6-share-apt-re/",
               "type": "share",
               "price": 745,
-              "left": 4,
+              "left": null,
               "status": "available",
-              "start": "15 February 2027",
+              "start": "1 January 2027",
               "terms": null
             },
             {
@@ -423,7 +423,7 @@
               "type": "studio",
               "price": 955,
               "left": null,
-              "status": "waitlist",
+              "status": "unavailable",
               "start": "",
               "terms": null
             }
@@ -607,9 +607,9 @@
               "url": "https://iglu.com.au/rooms/brisbane/kelvin-grove/single-bedroom-2-share-apt-kg/",
               "type": "share",
               "price": 479,
-              "left": 1,
-              "status": "available",
-              "start": "10 February 2027",
+              "left": null,
+              "status": "waitlist",
+              "start": "",
               "terms": null
             },
             {
@@ -827,7 +827,7 @@
               "url": "https://iglu.com.au/rooms/melbourne/south-yarra/single-bedroom-6-share-apt-sy/",
               "type": "share",
               "price": 555,
-              "left": null,
+              "left": 5,
               "status": "available",
               "start": "",
               "terms": null
