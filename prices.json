@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30 10:13:55",
+  "fetched_at": "2026-12-30 14:50:16",
   "cities": [
     {
       "city": "悉尼 Sydney",
@@ -647,9 +647,9 @@
               "url": "https://iglu.com.au/rooms/melbourne/flagstaff-gardens/standard-studio-apartment-fg/",
               "type": "studio",
               "price": 635,
-              "left": 1,
-              "status": "available",
-              "start": "1 February 2027",
+              "left": null,
+              "status": "waitlist",
+              "start": "",
               "terms": null
             },
             {
