@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-30 14:50:16",
+  "fetched_at": "2026-12-31 04:10:42",
   "cities": [
     {
       "city": "悉尼 Sydney",
@@ -217,9 +217,9 @@
               "url": "https://iglu.com.au/rooms/sydney/chatswood/single-bedroom-6-share-apt-ch/",
               "type": "share",
               "price": 595,
-              "left": null,
-              "status": "unavailable",
-              "start": "",
+              "left": 2,
+              "status": "available",
+              "start": "20 January 2027",
               "terms": null
             },
             {
@@ -227,9 +227,9 @@
               "url": "https://iglu.com.au/rooms/sydney/chatswood/single-bedroom-5-share-apt-ch/",
               "type": "share",
               "price": 615,
-              "left": 1,
+              "left": 4,
               "status": "available",
-              "start": "25 February 2027",
+              "start": "16 February 2027",
               "terms": null
             },
             {
@@ -259,7 +259,7 @@
               "price": 785,
               "left": null,
               "status": "available",
-              "start": "",
+              "start": "3 February 2027",
               "terms": null
             },
             {
