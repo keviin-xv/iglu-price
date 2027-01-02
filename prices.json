@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2027-01-02 03:58:20",
+  "fetched_at": "2027-01-02 09:52:03",
   "cities": [
     {
       "city": "悉尼 Sydney",
@@ -282,9 +282,9 @@
               "url": "https://iglu.com.au/rooms/sydney/mascot/single-bedroom-6-share-apt-ma/",
               "type": "share",
               "price": 685,
-              "left": 1,
-              "status": "available",
-              "start": "27 January 2027",
+              "left": null,
+              "status": "waitlist",
+              "start": "",
               "terms": null
             },
             {
@@ -472,7 +472,7 @@
               "url": "https://iglu.com.au/rooms/sydney/waterloo/standard-studio-apartment-wa/",
               "type": "studio",
               "price": 825,
-              "left": 5,
+              "left": null,
               "status": "available",
               "start": "5 January 2027",
               "terms": null
@@ -522,7 +522,7 @@
               "url": "https://iglu.com.au/rooms/brisbane/brisbane-city/student-room-shared-bathroom-bc/",
               "type": "share",
               "price": 429,
-              "left": null,
+              "left": 5,
               "status": "available",
               "start": "8 February 2027",
               "terms": null
@@ -577,7 +577,7 @@
               "url": "https://iglu.com.au/rooms/brisbane/kelvin-grove/single-bedroom-6-share-apt-kg/",
               "type": "share",
               "price": 399,
-              "left": 5,
+              "left": 4,
               "status": "available",
               "start": "11 February 2027",
               "terms": null
@@ -802,9 +802,9 @@
               "url": "https://iglu.com.au/rooms/melbourne/melbourne-city/premium-studio-apartment-mc/",
               "type": "studio",
               "price": 715,
-              "left": 4,
+              "left": 3,
               "status": "available",
-              "start": "10 February 2027",
+              "start": "17 February 2027",
               "terms": null
             }
           ]
